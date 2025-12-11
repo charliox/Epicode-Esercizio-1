@@ -1,0 +1,49 @@
+body {
+    border:2px solid red;
+    margin:0;
+    padding:8px;
+}
+
+#header {
+    border: 2px solid blue;
+    padding: 8px;
+    /*text-align: center; */
+}
+
+.nav {
+    background-color: bisque;
+    border-top: solid 2px orange;
+    padding: 2pz;
+}
+
+.nav ul {
+    list-style: none;
+    text.allign: center;
+    padding: 0;
+}
+
+.nav li {
+    display: inline;
+    margin: 0 10px;
+}
+
+header img {
+    width: 150px;
+    display: block;
+    margin: auto;
+    margin-bottom: 8px;
+}
+
+#main {
+    border:2px solid green;
+    padding: 8px;
+    margin: 10px 0;
+}
+
+#main img {
+    width:100%;
+}
+
+#footer {
+
+}
